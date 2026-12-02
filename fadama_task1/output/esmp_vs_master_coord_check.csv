@@ -1,0 +1,37 @@
+id,state,lga_esmp,community,subproject,activity,esmp_lat,esmp_lon,coord_check,coord_status,master_match_how,master_id,master_lga,master_conf,master_cat,master_lat,master_lon,dist_to_matched_lga_km,nearest_master_id,nearest_master_lga,nearest_dist_km
+1,Akwa Ibom,Nsit Atai,Nda Nsit,Nda Nsit Poultry,Poultry production,4.8436,7.98615,ok,ok,exact,F3-0021,Nsit Atai,high,matched_both,4.8177,8.02593,5.27,F3-0021,Nsit Atai,5.27
+2,Akwa Ibom,Abak,Midim (behind Urua Akpan Ibom),Unique Poultry,Poultry production,5.02782,7.70575,ok,ok,exact,F3-0012,Abak,high,matched_both,5.001655,7.7883,9.6,F3-0012,Abak,9.6
+3,Akwa Ibom,Ikot Ekpene,Ibong Ikot Akan (opposite Civic Centre),Ima Abasi FCA Market,Rural market (community infrastructure),5.1917,7.68853,ok,ok,exact,F3-0017,Ikot Ekpene,high,matched_both,5.187885,7.70925,2.33,F3-0017,Ikot Ekpene,2.33
+4,Akwa Ibom,Abak,Midim (Odoro Idim),Treasure Field Piggery,Pig production,5.02922,7.7038,ok,ok,exact,F3-0012,Abak,high,matched_both,5.001655,7.7883,9.85,F3-0012,Abak,9.85
+5,Bayelsa,Yenagoa,Agbia,Agbia FCA Borehole,Borehole (community infrastructure),5.05455,6.35622,ok,ok,no_match,,,,,,,,F3-0171,Southern Ijaw,45.4
+6,Bayelsa,Nembe,Ologiama,Diepataye Fish Farmers CSL,Aquaculture (fish ponds),4.61322,6.27908,ok,ok,no_match,,,,,,,,F3-0171,Southern Ijaw,26.49
+7,Bayelsa,Yenagoa,Ogbogoro,Ogbogoro Poultry Farmers CSL,Poultry production,4.91248,6.2554,ok,ok,no_match,,,,,,,,F3-0171,Southern Ijaw,26.27
+8,Delta,Isoko North,Akiewhe Owhe (Ubido Street),Ewomazino Fish Farm,Aquaculture (fish ponds),5.53013,6.1579,ok,ok,exact,F3-0160,Isoko North,moderate-high,same_location_name_mismatch,5.485,6.3278,19.46,F3-0160,Isoko North,19.46
+9,Delta,Aniocha South,Ejeme Aniogor (CPN Road),Aniogor FCA Coldroom,Cold room (community infrastructure),6.01737,6.36275,ok,ok,no_match,,,,,,,,F3-0160,Isoko North,59.32
+10,Delta,Ughelli North,Aragba-Orogun,Akpoesili-Ofuobi Cross FCA Market Stalls,"Market stalls, VIP toilets, borehole",5.73228,6.13972,ok,ok,no_match,,,,,,,,F3-0160,Isoko North,34.49
+11,Delta,Ughelli South,"Ogoni Olomu (Opre St, off New Ogoni/Ophori Rd)",Emuna Piggery,"Pig production (pen renovation, stocking)",5.45042,5.94108,ok,ok,no_match,,,,,,,,F3-0059,Patani,35.46
+12,Delta,Isoko North,Owhelogbo (Otor Igho Road),Ewoma Poultry,Poultry (egg production),5.57153,6.17733,ok,ok,exact,F3-0160,Isoko North,moderate-high,same_location_name_mismatch,5.485,6.3278,19.23,F3-0160,Isoko North,19.23
+13,Delta,Aniocha North,Onicha-Olona,"Onicha Olona Water, Sanitation and Waste Facilities","Water harvesting, sanitation at market",5.91305,5.5798,doubtful: point lies far SW of Aniocha North,doubtful,no_match,,,,,,,,F3-0060,Sapele,11.12
+14,Delta,Ndokwa East,Obikwele (Umuanukwu Quarters),Ekenedilichukwu Widows Cassava Mill,Cassava processing,6.86346,6.49626,doubtful: point lies north of Delta State (5.86 likely),doubtful,no_match,,,,,,,,F3-0060,Sapele,144.51
+15,Enugu,Isi-Uzo,Eha-Amufu,Eba Cassava (Garri) Processing,Cassava/garri processing,6.655,7.77705,ok (labels swapped in source),swapped_fixed,no_match,,,,,,,,F3-0176,Enugu East,35.12
+16,Enugu,Enugu North (form),Etiti Ngwo II,Kelechi Piggery,Pig production,6.44007,7.4586,ok (labels swapped in source),swapped_fixed,no_match,,,,,,,,F3-0176,Enugu East,8.08
+17,Enugu,Awgu,Obeagu,Chisom Obeagu FCA Rural Market Stores,Rural market (community infrastructure),6.14019,7.42364,ok (labels swapped in source),swapped_fixed,no_match,,,,,,,,F3-0176,Enugu East,40.89
+18,Enugu,Enugu North (form),Etiti Ngwo I,Godswill Poultry,Poultry (egg production),6.4347,7.44136,ok (labels swapped in source),swapped_fixed,no_match,,,,,,,,F3-0176,Enugu East,9.73
+19,Katsina,Kankara,Kuka-Sheka (Dorowar Natiba fadama site),Kuka-Sheka Irrigation,Irrigation (dry-season farming),,,missing,missing,exact,F3-0091,Kankara,high,matched_both,11.95249,7.386905,,,,
+20,Katsina,Baure,'Yanduna village,'Yanduna 'Yarlalle Orchard,Orchard (sustainable land management),,,missing,missing,exact,F3-0082,Baure,high,matched_both,12.813285,8.767135,,,,
+21,Katsina,Katsina,Katoge village,Katoge Noma da Kiwo Poultry,Poultry housing,,,missing,missing,exact,F3-0093,Katsina,high,matched_both,12.99823,7.60805,,,,
+22,Katsina,Bindawa,"Zumunta, Bindawa",Zumunta FCA Drinking Water Points,Drinking water points for humans and animals,,,missing,missing,exact,F3-0083,Bindawa,high,matched_both,12.690335,7.82032,,,,
+23,Katsina,Kaita,Haruna Kaita,Kaita Haruna 'Yanhoho Fadama Access Road,Access road,,,missing,missing,exact,F3-0090,Kaita,high,matched_both,13.12751,7.73445,,,,
+24,Katsina,Mai'Adua,Maikoni Tambari / 'Yarkunti village,'Yarkunti Women Groundnut Processing,Groundnut oil processing,13.03855,8.17698,ok,ok,exact,F3-0095,Maiadua,high,matched_both,13.19056,8.21167,17.32,F3-0085,Daura,12.47
+25,Ogun,Odogbolu,Imosan village,Oyinladun Apiculture,Beekeeping,6.82408,3.89238,ok,ok,no_match,,,,,,,,F3-0184,Obafemi Owode,39.33
+26,Ogun,Ifo,Igbogun village,Ibogun (Igbogun) Aquaculture,Aquaculture (fish ponds),6.93193,3.20305,ok,ok,no_match,,,,,,,,F3-0184,Obafemi Owode,42.65
+27,Ogun,Ewekoro,Okolemo village,Igba-Otun Cassava Processing Centre,Cassava processing,6.87935,3.16955,ok,ok,no_match,,,,,,,,F3-0184,Obafemi Owode,47.6
+28,Ogun,Abeokuta North,Ipaya,Ifekowajo Irrigation Scheme,Irrigation,7.37185,3.02457,ok,ok,no_match,,,,,,,,F3-0184,Obafemi Owode,74.23
+29,Ogun,Ifo,Igbogun village,Igbogun FCA Mini-Water Scheme,Borehole and reservoir (community infrastructure),6.9286,3.20255,ok,ok,no_match,,,,,,,,F3-0184,Obafemi Owode,42.77
+30,Ogun,Yewa South,Oke-Odan (along Ajilete-Idi-Iroko road),Irewole FCA Open Market Stall,Market stalls (community infrastructure),7.80742,3.85905,doubtful: minutes identical to no. 25; point lies outside Ogun,doubtful,no_match,,,,,,,,F3-0184,Obafemi Owode,94.79
+31,Ogun,Ikenne,Iperu,Atake Piggery Pen Renovation,Pig production (pen renovation),6.91877,3.67852,ok,ok,no_match,,,,,,,,F3-0184,Obafemi Owode,13.86
+32,Ogun,Abeokuta North,Emi town (per text),Oluwatobi Poultry,Poultry production,7.34218,3.02485,ok,ok,no_match,,,,,,,,F3-0184,Obafemi Owode,72.42
+33,Osun,Iwo,"Olowe village, Molete Quarters",Irepodun Cassava Processing,Cassava/garri processing,7.66072,4.21852,ok,ok,exact,F3-0121,Iwo,high,matched_both,7.655375,4.161415,6.32,F3-0121,Iwo,6.32
+34,Osun,Orolu,Idi-Iroko Adeyemo,Irenwami FCA Market Stalls,Open market stalls (community infrastructure),7.90674,4.47846,ok,ok,exact,F3-0238,Orolu,low,aiddata_only_unverified,7.90159,4.47283,0.84,F3-0238,Orolu,0.84
+35,Rivers,Ahoada West,Ebriba I & II,Ebriba FCA Market Stalls,20 open market stalls (community infrastructure),5.1489,6.54109,ok,ok,exact,F3-0135,Ahoada West,high,matched_both,5.0858,6.47089,10.47,F3-0135,Ahoada West,10.47
+36,Sokoto,Yabo,Dagawa / Ruggar Iya,Dagawa/Ruggar Iya Fadama Access Road,Access road (cross-FCA),,,missing,missing,exact,F3-0159,Yabo,high,matched_both,12.661195,5.03745,,,,
